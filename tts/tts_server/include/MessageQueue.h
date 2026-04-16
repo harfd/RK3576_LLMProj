@@ -7,6 +7,7 @@
 #include <memory>
 #include <atomic>
 #include <cstdint>
+#include <string>
 
 struct AudioMessage {
     std::unique_ptr<int16_t[]> data;

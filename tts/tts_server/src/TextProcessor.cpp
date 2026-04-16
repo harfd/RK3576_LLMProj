@@ -1,6 +1,7 @@
 #include "TextProcessor.h"
 #include "Utils.h"
 #include <algorithm>
+#include <cstdint>
 
 std::string TextProcessor::extract_after_think(const std::string &input)
 {

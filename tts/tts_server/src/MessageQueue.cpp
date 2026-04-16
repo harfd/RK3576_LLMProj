@@ -1,4 +1,5 @@
 #include "MessageQueue.h"
+#include <string>
 
 void DoubleMessageQueue::push_text(const std::string &msg)
 {
