@@ -28,3 +28,9 @@ Microphone::~Microphone() {
 }
 
 }  // namespace sherpa_onnx
+
+/*
+Pa_Initialize() 是初始化 PortAudio
+Pa_Terminate() 是程序结束时释放 PortAudio 资源
+Pa_GetErrorText(err) 用于打印错误信息
+*/

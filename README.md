@@ -21,15 +21,15 @@
 
 
 **启动TTS模块**
-- cd ~/work/LLM_Voice_Flow/tts/build
+- cd ~/work/RK3576_LLMProj/tts/build
 - taskset -c 4,5 ./tts_server ../models/single_speaker_fast.bin
 
 **启动DeepSeek大模型推理模块**
-- cd ~/work/LLM_Voice_Flow/llm/rknn-llm/examples/DeepSeek-R1-Distill-Qwen-1.5B_Demo/deploy/build
-- ./llm_demo ~/work/LLM_Voice_Flow/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm 
+- cd ~/work/RK3576_LLMProj/llm/rknn-llm/examples/DeepSeek-R1-Distill-Qwen-1.5B_Demo/deploy/build
+- ./llm_demo ~/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm 
 
 **启动voice模块**
-- cd ~/work/LLM_Voice_Flow/voicecd ~/work/LLM_Voice_Flow/voice/models/models
+- cd ~/work/RK3576_LLMProj/voicecd ~/work/LLM_Voice_Flow/voice/models
 - taskset -c 0,1 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1   --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt   --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx   --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx   --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx
 
 
