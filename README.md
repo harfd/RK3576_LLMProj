@@ -1,8 +1,5 @@
 # 端侧部署C++项目-基于DeepSeek与RK3576的模块化离线智能语音交互系统
 
-## 项目视频文档解析
-**添加微信**：auto_drive_yue
-
 ## 项目概述
 
 本项目开发了一套**全离线、模块化**的智能语音交互系统，基于RK3576 NPU实现端到端智能语音交互流水线，集成**流式ASR、DeepSeek大模型推理、TTS语音合成-双缓冲队列**三大核心模块。系统采用松耦合架构，各模块通过**标准化接口(封装ZeroMQ通信协议)**交互，在嵌入式环境下实现4秒内的**语音输入→LLM思考→语音输出闭环**。
@@ -29,7 +26,7 @@
 - ./llm_demo ~/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm 
 
 **启动voice模块**
-- cd ~/work/RK3576_LLMProj/voicecd ~/work/LLM_Voice_Flow/voice/models
+- cd ~/work/RK3576_LLMProj/voice/models
 - taskset -c 0,1 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1   --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt   --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx   --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx   --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx
 
 

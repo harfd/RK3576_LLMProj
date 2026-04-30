@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RK3576 智能语音控制台</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">RK3576 Offline Voice Console</p>
+          <h1>语音链路控制台</h1>
+          <p class="hero-copy">
+            面向开发板触控屏的轻量控制面板，支持一键启停、实时状态、文本流转可视化和日志观察。
+          </p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-label">系统状态</span>
+            <strong id="overall-status">加载中</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">屏幕时间</span>
+            <strong id="clock">--:--:--</strong>
+          </div>
+          <div class="metric-card error-card">
+            <span class="metric-label">最近异常</span>
+            <strong id="last-error">暂无</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <section class="panel controls-panel">
+          <div class="panel-heading">
+            <h2>全局控制</h2>
+            <p>大按钮适合触控操作。首次联调建议先单独启动模块，不要直接点“启动全部”。</p>
+          </div>
+          <div class="control-grid">
+            <button class="action-btn primary" data-action="start-all">启动全部</button>
+            <button class="action-btn warning" data-action="restart-all">重启全部</button>
+            <button class="action-btn danger" data-action="stop-all">停止全部</button>
+            <button class="action-btn subtle" data-action="refresh-status">刷新状态</button>
+            <button class="action-btn subtle" data-action="leave-fullscreen">退出全屏</button>
+            <button class="action-btn subtle" data-action="open-kiosk-help">屏幕启动提示</button>
+            <button class="action-btn danger" data-action="exit-front">退出界面</button>
+          </div>
+          <p class="hint" id="action-hint">建议分步启动顺序：TTS → LLM → Voice</p>
+        </section>
+
+        <section class="panel resources-panel">
+          <div class="panel-heading">
+            <h2>系统监控</h2>
+            <p>实时观察开发板 CPU 和内存占用，辅助判断性能瓶颈和资源异常。</p>
+          </div>
+          <div class="resource-grid">
+            <article class="resource-card">
+              <div class="resource-head">
+                <h3>CPU</h3>
+                <strong id="cpu-usage">--</strong>
+              </div>
+              <div class="resource-bar">
+                <span id="cpu-bar"></span>
+              </div>
+              <p class="resource-meta" id="cpu-meta">等待采样</p>
+            </article>
+            <article class="resource-card">
+              <div class="resource-head">
+                <h3>内存</h3>
+                <strong id="memory-usage">--</strong>
+              </div>
+              <div class="resource-bar">
+                <span id="memory-bar"></span>
+              </div>
+              <p class="resource-meta" id="memory-meta">等待采样</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel services-panel">
+          <div class="panel-heading">
+            <h2>服务状态</h2>
+            <p>在这里直接启动、停止或重启 `tts`、`llm`、`voice` 三个进程。</p>
+          </div>
+          <div class="service-grid" id="service-grid"></div>
+        </section>
+
+        <section class="panel sessions-panel">
+          <div class="panel-heading">
+            <h2>LLM 对话框栏</h2>
+            <p>这里只显示大模型收到的内容和输出的内容，便于像聊天界面一样观察交互。</p>
+          </div>
+          <div class="session-list" id="session-list"></div>
+        </section>
+
+        <section class="panel logs-panel">
+          <div class="panel-heading">
+            <h2>运行日志</h2>
+            <p>保留最近日志，支持按服务过滤。</p>
+          </div>
+          <div class="log-toolbar">
+            <label for="log-filter">日志过滤</label>
+            <select id="log-filter">
+              <option value="all">全部</option>
+              <option value="tts">TTS</option>
+              <option value="llm">LLM</option>
+              <option value="voice">Voice</option>
+              <option value="system">System</option>
+            </select>
+            <button class="small-btn" id="clear-log-btn">清空本地视图</button>
+          </div>
+          <div class="log-list" id="log-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <template id="service-card-template">
+      <article class="service-card">
+        <div class="service-header">
+          <div>
+            <p class="service-title"></p>
+            <span class="service-status"></span>
+          </div>
+          <div class="service-led"></div>
+        </div>
+        <dl class="service-meta">
+          <div>
+            <dt>PID</dt>
+            <dd class="service-pid">-</dd>
+          </div>
+          <div>
+            <dt>运行时长</dt>
+            <dd class="service-uptime">0s</dd>
+          </div>
+          <div>
+            <dt>最近日志</dt>
+            <dd class="service-log-at">-</dd>
+          </div>
+          <div>
+            <dt>退出码</dt>
+            <dd class="service-exit-code">-</dd>
+          </div>
+        </dl>
+        <p class="service-error">暂无异常</p>
+        <div class="service-actions">
+          <button class="small-btn service-start">启动</button>
+          <button class="small-btn service-restart">重启</button>
+          <button class="small-btn service-stop danger-outline">停止</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

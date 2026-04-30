@@ -1,0 +1,914 @@
+[2026-04-30T14:30:04.785640+00:00] [system] started with pid=5013
+[2026-04-30T14:30:04.969938+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T14:30:04.970718+00:00] [stderr] 
+[2026-04-30T14:30:04.971655+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T14:30:22.172830+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T14:30:22.182123+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.192545+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.195850+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T14:30:22.201627+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T14:30:22.206670+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T14:30:22.210685+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T14:30:22.213848+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:30:22.217951+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.221711+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.224972+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:30:22.227216+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:30:22.233812+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.238661+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.244793+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:30:22.248930+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T14:30:22.252648+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.296510+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.303062+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T14:30:22.307751+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:30:22.313622+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.329051+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.331041+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T14:30:22.334202+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:30:22.337544+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.340516+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.343321+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T14:30:22.347136+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:30:22.349408+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.352978+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.354675+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T14:30:22.360546+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T14:30:22.362306+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.366221+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.368196+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T14:30:22.370369+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:30:22.371105+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.372807+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.374673+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T14:30:22.377877+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:30:22.380826+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.385317+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.389287+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:30:22.392214+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:30:22.395830+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.398366+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.401874+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:30:22.404476+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:30:22.406062+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:30:22.407140+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:30:22.410340+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:30:22.412142+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:30:22.413159+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:30:22.414552+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T14:30:22.417027+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:30:22.419163+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:30:22.421499+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:30:22.424072+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:30:22.426586+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:30:22.429325+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T14:30:22.431740+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:30:22.434566+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:30:22.437126+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:30:22.438975+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:30:22.440720+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:30:22.442300+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:30:22.444355+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:30:22.636468+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T14:30:22.650866+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:30:22.652057+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:30:22.653112+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:30:22.653854+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T14:30:22.674610+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:30:22.675521+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:30:22.676951+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:30:22.678147+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:30:22.787613+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:30:22.788201+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:30:22.789922+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:30:22.790941+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:30:22.793200+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:30:22.795144+00:00] [stderr] Num devices: 14
+[2026-04-30T14:30:22.796639+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T14:30:22.797834+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T14:30:22.798766+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T14:30:22.800667+00:00] [stderr]    3 USB Audio Device: - (hw:3,0)
+[2026-04-30T14:30:22.802257+00:00] [stderr]    4 sysdefault
+[2026-04-30T14:30:22.803668+00:00] [stderr]    5 lavrate
+[2026-04-30T14:30:22.805177+00:00] [stderr]    6 samplerate
+[2026-04-30T14:30:22.806943+00:00] [stderr]    7 speexrate
+[2026-04-30T14:30:22.809674+00:00] [stderr]    8 pulse
+[2026-04-30T14:30:22.811233+00:00] [stderr]    9 speex
+[2026-04-30T14:30:22.812775+00:00] [stderr]    10 upmix
+[2026-04-30T14:30:22.814559+00:00] [stderr]    11 vdownmix
+[2026-04-30T14:30:22.816120+00:00] [stderr]    12 dmix
+[2026-04-30T14:30:22.817876+00:00] [stderr]  * 13 default
+[2026-04-30T14:30:22.819881+00:00] [stderr] Use device: 13
+[2026-04-30T14:30:22.821209+00:00] [stderr]   Name: default
+[2026-04-30T14:30:22.822920+00:00] [stderr]   Max input channels: 32
+[2026-04-30T14:30:22.841241+00:00] [stderr] Started 111111111
+[2026-04-30T14:30:27.871884+00:00] [stderr] 
+[2026-04-30T14:30:28.521636+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T14:35:27.673055+00:00] [system] stopping pid=5013
+[2026-04-30T14:35:27.686303+00:00] [stderr] 0:喂喂
+[2026-04-30T14:35:27.689346+00:00] [stderr] Caught Ctrl + C. Exiting...
+[2026-04-30T14:35:27.708113+00:00] [stderr] terminate called after throwing an instance of 'zmq::error_t'
+[2026-04-30T14:35:27.716812+00:00] [stderr]   what():  Interrupted system call
+[2026-04-30T14:36:38.906649+00:00] [system] started with pid=5896
+[2026-04-30T14:36:39.061527+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T14:36:39.062231+00:00] [stderr] 
+[2026-04-30T14:36:39.067650+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T14:36:57.330731+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T14:36:57.339767+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.345530+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.346874+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T14:36:57.348205+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T14:36:57.352167+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T14:36:57.354751+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T14:36:57.355861+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:36:57.361901+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.366856+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.368438+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:36:57.369398+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:36:57.370385+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.371326+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.376331+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:36:57.379734+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T14:36:57.380759+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.381548+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.382370+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T14:36:57.383221+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:36:57.384996+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.386922+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.389981+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T14:36:57.392749+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:36:57.395196+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.397326+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.399618+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T14:36:57.401241+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:36:57.403279+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.405661+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.407992+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T14:36:57.410594+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T14:36:57.413000+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.414495+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.415643+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T14:36:57.416724+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:36:57.417887+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.418905+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.420008+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T14:36:57.421060+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:36:57.422185+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.423133+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.425003+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:36:57.425954+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:36:57.426904+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.427917+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.431031+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:36:57.431964+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:36:57.432705+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:36:57.433526+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:36:57.434919+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:36:57.435861+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:36:57.437059+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:36:57.438075+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T14:36:57.453718+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:36:57.455452+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:36:57.456086+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:36:57.459127+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:36:57.461377+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:36:57.463974+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T14:36:57.466269+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:36:57.468715+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:36:57.470270+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:36:57.471110+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:36:57.471905+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:36:57.472508+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:36:57.472909+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:36:57.742677+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T14:36:57.754961+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:36:57.755985+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:36:57.757474+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:36:57.759406+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T14:36:57.773793+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:36:57.774772+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:36:57.776041+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:36:57.777691+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:36:57.891100+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:36:57.892070+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:36:57.893532+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:36:57.895307+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:36:57.898233+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:36:57.900695+00:00] [stderr] Num devices: 14
+[2026-04-30T14:36:57.902727+00:00] [stderr] Use specified device: 3
+[2026-04-30T14:36:57.905714+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T14:36:57.907903+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T14:36:57.910244+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T14:36:57.912590+00:00] [stderr]  * 3 USB Audio Device: - (hw:3,0)
+[2026-04-30T14:36:57.914056+00:00] [stderr]    4 sysdefault
+[2026-04-30T14:36:57.915486+00:00] [stderr]    5 lavrate
+[2026-04-30T14:36:57.918016+00:00] [stderr]    6 samplerate
+[2026-04-30T14:36:57.919754+00:00] [stderr]    7 speexrate
+[2026-04-30T14:36:57.921711+00:00] [stderr]    8 pulse
+[2026-04-30T14:36:57.924179+00:00] [stderr]    9 speex
+[2026-04-30T14:36:57.925310+00:00] [stderr]    10 upmix
+[2026-04-30T14:36:57.926830+00:00] [stderr]    11 vdownmix
+[2026-04-30T14:36:57.929204+00:00] [stderr]    12 dmix
+[2026-04-30T14:36:57.931282+00:00] [stderr]    13 default
+[2026-04-30T14:36:57.933311+00:00] [stderr] Use device: 3
+[2026-04-30T14:36:57.937563+00:00] [stderr]   Name: USB Audio Device: - (hw:3,0)
+[2026-04-30T14:36:57.940057+00:00] [stderr]   Max input channels: 1
+[2026-04-30T14:36:57.942209+00:00] [stderr] Expression 'paInvalidSampleRate' failed in '/home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/build/_deps/portaudio-src/src/hostapi/alsa/pa_linux_alsa.c', line: 2050
+[2026-04-30T14:36:57.944719+00:00] [stderr] Expression 'PaAlsaStreamComponent_InitialConfigure( &self->capture, inParams, self->primeBuffers, hwParamsCapture, &realSr )' failed in '/home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/build/_deps/portaudio-src/src/hostapi/alsa/pa_linux_alsa.c', line: 2721
+[2026-04-30T14:36:57.946665+00:00] [stderr] Expression 'PaAlsaStream_Configure( stream, inputParameters, outputParameters, sampleRate, framesPerBuffer, &inputLatency, &outputLatency, &hostBufferSizeMode )' failed in '/home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/build/_deps/portaudio-src/src/hostapi/alsa/pa_linux_alsa.c', line: 2845
+[2026-04-30T14:36:57.948550+00:00] [stderr] portaudio error: Invalid sample rate
+[2026-04-30T14:37:19.037095+00:00] [system] started with pid=5952
+[2026-04-30T14:37:19.118953+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T14:37:19.119554+00:00] [stderr] 
+[2026-04-30T14:37:19.120253+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T14:37:36.184405+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T14:37:36.195061+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.203972+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.209030+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T14:37:36.218892+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T14:37:36.223802+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T14:37:36.226192+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T14:37:36.227032+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:37:36.228001+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.228882+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.229921+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:37:36.230934+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:37:36.231980+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.232968+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.234108+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:37:36.235274+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T14:37:36.236302+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.237148+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.238058+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T14:37:36.239006+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:37:36.246072+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.253519+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.256103+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T14:37:36.257497+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:37:36.259217+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.260828+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.262051+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T14:37:36.264065+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:37:36.267359+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.269687+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.270796+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T14:37:36.272345+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T14:37:36.274540+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.276289+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.277755+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T14:37:36.279905+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:37:36.282634+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.285124+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.286379+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T14:37:36.287288+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:37:36.289275+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.290864+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.313036+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:37:36.314048+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:37:36.315581+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.316529+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.319176+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:37:36.321058+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:37:36.322918+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:37:36.324228+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:37:36.326175+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:37:36.327464+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:37:36.331840+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:37:36.333392+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T14:37:36.337996+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:37:36.339095+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:37:36.341848+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:37:36.344376+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:37:36.347778+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:37:36.349290+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T14:37:36.351949+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:37:36.352992+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:37:36.355426+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:37:36.357408+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:37:36.358843+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:37:36.362095+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:37:36.363758+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:37:36.586585+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T14:37:36.599096+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:37:36.600346+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:37:36.601967+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:37:36.603193+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T14:37:36.618629+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:37:36.619741+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:37:36.621414+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:37:36.622726+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:37:36.768529+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:37:36.770973+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:37:36.773877+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:37:36.776215+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:37:36.778726+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:37:36.780142+00:00] [stderr] Num devices: 14
+[2026-04-30T14:37:36.781324+00:00] [stderr] Use specified device: 3
+[2026-04-30T14:37:36.784567+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T14:37:36.786540+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T14:37:36.788324+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T14:37:36.789494+00:00] [stderr]  * 3 USB Audio Device: - (hw:3,0)
+[2026-04-30T14:37:36.792035+00:00] [stderr]    4 sysdefault
+[2026-04-30T14:37:36.793526+00:00] [stderr]    5 lavrate
+[2026-04-30T14:37:36.795019+00:00] [stderr]    6 samplerate
+[2026-04-30T14:37:36.798081+00:00] [stderr]    7 speexrate
+[2026-04-30T14:37:36.799539+00:00] [stderr]    8 pulse
+[2026-04-30T14:37:36.801174+00:00] [stderr]    9 speex
+[2026-04-30T14:37:36.803500+00:00] [stderr]    10 upmix
+[2026-04-30T14:37:36.805234+00:00] [stderr]    11 vdownmix
+[2026-04-30T14:37:36.806608+00:00] [stderr]    12 dmix
+[2026-04-30T14:37:36.808197+00:00] [stderr]    13 default
+[2026-04-30T14:37:36.809440+00:00] [stderr] Use device: 3
+[2026-04-30T14:37:36.810600+00:00] [stderr]   Name: USB Audio Device: - (hw:3,0)
+[2026-04-30T14:37:36.812886+00:00] [stderr]   Max input channels: 1
+[2026-04-30T14:37:36.815613+00:00] [stderr] Expression 'paInvalidSampleRate' failed in '/home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/build/_deps/portaudio-src/src/hostapi/alsa/pa_linux_alsa.c', line: 2050
+[2026-04-30T14:37:36.818448+00:00] [stderr] Expression 'PaAlsaStreamComponent_InitialConfigure( &self->capture, inParams, self->primeBuffers, hwParamsCapture, &realSr )' failed in '/home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/build/_deps/portaudio-src/src/hostapi/alsa/pa_linux_alsa.c', line: 2721
+[2026-04-30T14:37:36.821075+00:00] [stderr] Expression 'PaAlsaStream_Configure( stream, inputParameters, outputParameters, sampleRate, framesPerBuffer, &inputLatency, &outputLatency, &hostBufferSizeMode )' failed in '/home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/build/_deps/portaudio-src/src/hostapi/alsa/pa_linux_alsa.c', line: 2845
+[2026-04-30T14:37:36.824402+00:00] [stderr] portaudio error: Invalid sample rate
+[2026-04-30T14:45:22.721678+00:00] [system] started with pid=7113
+[2026-04-30T14:45:22.805621+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T14:45:22.806515+00:00] [stderr] 
+[2026-04-30T14:45:22.807635+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T14:45:40.693599+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T14:45:40.715061+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.718274+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.720382+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T14:45:40.724399+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T14:45:40.725755+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T14:45:40.726906+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T14:45:40.729862+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:45:40.736497+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.740124+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.742052+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:45:40.743277+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:45:40.745523+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.746646+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.747807+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:45:40.749069+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T14:45:40.750118+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.751121+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.752108+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T14:45:40.752790+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:45:40.753457+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.754131+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.754768+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T14:45:40.755661+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:45:40.756662+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.765064+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.765718+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T14:45:40.766331+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:45:40.767011+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.767601+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.768326+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T14:45:40.778494+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T14:45:40.781459+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.782114+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.782871+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T14:45:40.783537+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:45:40.784905+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.785511+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.787449+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T14:45:40.789531+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:45:40.793304+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.794809+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.801151+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:45:40.802006+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:45:40.802929+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:40.803797+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:40.804667+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:45:40.806076+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:45:40.807744+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:45:40.810741+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:45:40.815783+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:45:40.816618+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:45:40.817329+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:45:40.923927+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T14:45:40.960653+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:45:40.963131+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:45:40.966098+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:45:40.976617+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:45:40.978805+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:45:40.981315+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T14:45:40.984894+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:45:40.988557+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:45:40.990627+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:45:40.992753+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:45:40.994273+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:45:40.996124+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:45:40.998095+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:45:41.629539+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T14:45:41.665375+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:45:41.666439+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:45:41.667411+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:45:41.668535+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T14:45:41.696818+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:45:41.697568+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:45:41.698451+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:45:41.699193+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:45:41.818306+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:45:41.819150+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:45:41.820933+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:45:41.822816+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:45:41.825658+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:45:41.827531+00:00] [stderr] Num devices: 14
+[2026-04-30T14:45:41.829031+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T14:45:41.830763+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T14:45:41.831662+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T14:45:41.833057+00:00] [stderr]    3 USB Audio Device: - (hw:3,0)
+[2026-04-30T14:45:41.833858+00:00] [stderr]    4 sysdefault
+[2026-04-30T14:45:41.835143+00:00] [stderr]    5 lavrate
+[2026-04-30T14:45:41.836343+00:00] [stderr]    6 samplerate
+[2026-04-30T14:45:41.838154+00:00] [stderr]    7 speexrate
+[2026-04-30T14:45:41.839401+00:00] [stderr]    8 pulse
+[2026-04-30T14:45:41.841264+00:00] [stderr]    9 speex
+[2026-04-30T14:45:41.842490+00:00] [stderr]    10 upmix
+[2026-04-30T14:45:41.843913+00:00] [stderr]    11 vdownmix
+[2026-04-30T14:45:41.845315+00:00] [stderr]    12 dmix
+[2026-04-30T14:45:41.846602+00:00] [stderr]  * 13 default
+[2026-04-30T14:45:41.849026+00:00] [stderr] Use device: 13
+[2026-04-30T14:45:41.850671+00:00] [stderr]   Name: default
+[2026-04-30T14:45:41.852236+00:00] [stderr]   Max input channels: 32
+[2026-04-30T14:45:41.915955+00:00] [stderr] Started 111111111
+[2026-04-30T14:46:20.311680+00:00] [stderr] 
+[2026-04-30T14:46:20.361897+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T14:52:26.175297+00:00] [system] started with pid=3545
+[2026-04-30T14:52:26.295916+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T14:52:26.296970+00:00] [stderr] 
+[2026-04-30T14:52:26.297792+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T14:52:46.231718+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T14:52:46.233968+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.235414+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.236695+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T14:52:46.238152+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T14:52:46.239890+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T14:52:46.241180+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T14:52:46.242348+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:52:46.243539+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.245097+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.246845+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:52:46.248187+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:52:46.258940+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.260144+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.261427+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T14:52:46.262654+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T14:52:46.263917+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.265324+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.273159+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T14:52:46.277352+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:52:46.281449+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.282751+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.283910+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T14:52:46.285082+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:52:46.291511+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.300521+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.301985+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T14:52:46.303056+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T14:52:46.304188+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.305390+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.315331+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T14:52:46.317130+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T14:52:46.318566+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.319940+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.321488+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T14:52:46.322768+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:52:46.323865+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.324754+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.325897+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T14:52:46.326949+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:52:46.328089+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.328946+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.333419+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:52:46.334466+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:52:46.336132+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.337156+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.339245+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T14:52:46.340545+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:52:46.346666+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T14:52:46.350216+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:52:46.351519+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T14:52:46.353763+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:52:46.355197+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T14:52:46.357001+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T14:52:46.369309+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:52:46.371287+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:52:46.373398+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:52:46.377179+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:52:46.378132+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:52:46.379520+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T14:52:46.383518+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:52:46.384687+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:52:46.386144+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:52:46.389461+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:52:46.391328+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:52:46.394428+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:52:46.398832+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T14:52:46.608603+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T14:52:46.623013+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T14:52:46.624750+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T14:52:46.626554+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T14:52:46.627820+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T14:52:46.652652+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:52:46.654438+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:52:46.657288+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T14:52:46.661361+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T14:52:46.783421+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T14:52:46.785313+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T14:52:46.787146+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T14:52:46.799032+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:52:46.804276+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T14:52:46.807342+00:00] [stderr] Num devices: 14
+[2026-04-30T14:52:46.809415+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T14:52:46.813381+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T14:52:46.814626+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T14:52:46.818683+00:00] [stderr]    3 USB Audio Device: - (hw:3,0)
+[2026-04-30T14:52:46.823451+00:00] [stderr]    4 sysdefault
+[2026-04-30T14:52:46.830367+00:00] [stderr]    5 lavrate
+[2026-04-30T14:52:46.835154+00:00] [stderr]    6 samplerate
+[2026-04-30T14:52:46.837469+00:00] [stderr]    7 speexrate
+[2026-04-30T14:52:46.838973+00:00] [stderr]    8 pulse
+[2026-04-30T14:52:46.843973+00:00] [stderr]    9 speex
+[2026-04-30T14:52:46.845729+00:00] [stderr]    10 upmix
+[2026-04-30T14:52:46.848543+00:00] [stderr]    11 vdownmix
+[2026-04-30T14:52:46.850183+00:00] [stderr]    12 dmix
+[2026-04-30T14:52:46.857759+00:00] [stderr]  * 13 default
+[2026-04-30T14:52:46.861675+00:00] [stderr] Use device: 13
+[2026-04-30T14:52:46.866900+00:00] [stderr]   Name: default
+[2026-04-30T14:52:46.872469+00:00] [stderr]   Max input channels: 32
+[2026-04-30T14:52:46.873589+00:00] [stderr] Started 111111111
+[2026-04-30T14:53:12.721323+00:00] [stderr] 
+[2026-04-30T14:53:13.037006+00:00] [stderr] 0:你是什么[2K
+[2026-04-30T14:53:13.038504+00:00] [stderr] 
+[2026-04-30T14:53:13.683746+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:06:01.914742+00:00] [system] started with pid=5050
+[2026-04-30T15:06:02.176623+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T15:06:02.183953+00:00] [stderr] 
+[2026-04-30T15:06:02.186291+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T15:15:05.530886+00:00] [system] started with pid=3681
+[2026-04-30T15:15:05.646501+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T15:15:05.647299+00:00] [stderr] 
+[2026-04-30T15:15:05.650922+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T15:15:22.877188+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T15:15:22.884862+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.887974+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.901637+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T15:15:22.904058+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T15:15:22.906729+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T15:15:22.909400+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T15:15:22.910569+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:15:22.912279+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.919575+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.925262+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T15:15:22.934248+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:15:22.936070+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.937343+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.938716+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T15:15:22.939843+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T15:15:22.942206+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.942713+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.944135+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T15:15:22.945402+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:15:22.946488+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.947301+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.949567+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T15:15:22.951730+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:15:22.953575+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.956621+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.959322+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T15:15:22.962140+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:15:22.963416+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.965997+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.969367+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T15:15:22.970926+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T15:15:22.975018+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.976062+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.977601+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T15:15:22.979286+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:15:22.981383+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.982759+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.986734+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T15:15:22.989187+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:15:22.990925+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.992003+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:22.993562+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T15:15:22.994935+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:15:22.996474+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:22.999433+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:23.001976+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T15:15:23.003430+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T15:15:23.005401+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T15:15:23.006957+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T15:15:23.008524+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T15:15:23.010649+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T15:15:23.012494+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T15:15:23.014501+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T15:15:23.018721+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:15:23.020040+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:15:23.022227+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:15:23.024663+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:15:23.027271+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:15:23.028648+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T15:15:23.029521+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:15:23.030344+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:15:23.032407+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:15:23.033989+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:15:23.036309+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:15:23.038152+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T15:15:23.040252+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T15:15:23.296872+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T15:15:23.311055+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:15:23.312120+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:15:23.313269+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:15:23.318849+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T15:15:23.332424+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T15:15:23.333576+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T15:15:23.335233+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T15:15:23.337265+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T15:15:23.460801+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:15:23.461432+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:15:23.463588+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:15:23.464325+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:15:23.465563+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:15:23.467743+00:00] [stderr] Num devices: 14
+[2026-04-30T15:15:23.470362+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T15:15:23.473575+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T15:15:23.474851+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T15:15:23.476602+00:00] [stderr]    3 USB Audio Device: - (hw:3,0)
+[2026-04-30T15:15:23.480301+00:00] [stderr]    4 sysdefault
+[2026-04-30T15:15:23.482870+00:00] [stderr]    5 lavrate
+[2026-04-30T15:15:23.484376+00:00] [stderr]    6 samplerate
+[2026-04-30T15:15:23.486620+00:00] [stderr]    7 speexrate
+[2026-04-30T15:15:23.488098+00:00] [stderr]    8 pulse
+[2026-04-30T15:15:23.490309+00:00] [stderr]    9 speex
+[2026-04-30T15:15:23.492490+00:00] [stderr]    10 upmix
+[2026-04-30T15:15:23.495601+00:00] [stderr]    11 vdownmix
+[2026-04-30T15:15:23.498961+00:00] [stderr]    12 dmix
+[2026-04-30T15:15:23.502240+00:00] [stderr]  * 13 default
+[2026-04-30T15:15:23.505510+00:00] [stderr] Use device: 13
+[2026-04-30T15:15:23.510839+00:00] [stderr]   Name: default
+[2026-04-30T15:15:23.512934+00:00] [stderr]   Max input channels: 32
+[2026-04-30T15:15:23.528213+00:00] [stderr] Started 111111111
+[2026-04-30T15:15:49.414284+00:00] [stderr] 
+[2026-04-30T15:15:49.676814+00:00] [stderr] 0:你[2K
+[2026-04-30T15:15:49.680324+00:00] [stderr] 
+[2026-04-30T15:15:49.978293+00:00] [stderr] 0:你是什么[2K
+[2026-04-30T15:15:49.980056+00:00] [stderr] 
+[2026-04-30T15:15:50.684115+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:27:15.839969+00:00] [system] started with pid=4299
+[2026-04-30T15:27:15.993099+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T15:27:15.993910+00:00] [stderr] 
+[2026-04-30T15:27:15.994919+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T15:27:32.689323+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T15:27:32.693909+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.695946+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.698761+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T15:27:32.708826+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T15:27:32.710214+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T15:27:32.711357+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T15:27:32.712479+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:27:32.713718+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.714780+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.715844+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T15:27:32.716758+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:27:32.720529+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.734956+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.736066+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T15:27:32.737003+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T15:27:32.737987+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.738955+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.740161+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T15:27:32.741373+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:27:32.744626+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.747474+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.751250+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T15:27:32.751979+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:27:32.753359+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.754420+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.755634+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T15:27:32.757725+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:27:32.758701+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.759584+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.759998+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T15:27:32.761322+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T15:27:32.762305+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.762628+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.763978+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T15:27:32.764844+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:27:32.765590+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.767441+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.768168+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T15:27:32.774380+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:27:32.775715+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.776487+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.777747+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T15:27:32.782861+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:27:32.784490+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:32.785791+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:32.786735+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T15:27:32.788078+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T15:27:32.789282+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T15:27:32.790836+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T15:27:32.792502+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T15:27:32.794026+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T15:27:32.795320+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T15:27:32.797092+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T15:27:32.815019+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:27:32.816499+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:27:32.818521+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:27:32.820826+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:27:32.824434+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:27:32.826149+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T15:27:32.827588+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:27:32.829756+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:27:32.833327+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:27:32.834788+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:27:32.836922+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:27:32.840372+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T15:27:32.842270+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T15:27:33.104900+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T15:27:33.117844+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:27:33.118839+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:27:33.119894+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:27:33.121509+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T15:27:33.138376+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T15:27:33.139139+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T15:27:33.140333+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T15:27:33.141496+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T15:27:33.252112+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:27:33.252649+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:27:33.254859+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:27:33.256011+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:27:33.257133+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:27:33.258027+00:00] [stderr] Num devices: 14
+[2026-04-30T15:27:33.258442+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T15:27:33.259293+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T15:27:33.260798+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T15:27:33.262268+00:00] [stderr]    3 USB Audio Device: - (hw:3,0)
+[2026-04-30T15:27:33.263326+00:00] [stderr]    4 sysdefault
+[2026-04-30T15:27:33.264946+00:00] [stderr]    5 lavrate
+[2026-04-30T15:27:33.266449+00:00] [stderr]    6 samplerate
+[2026-04-30T15:27:33.267957+00:00] [stderr]    7 speexrate
+[2026-04-30T15:27:33.269532+00:00] [stderr]    8 pulse
+[2026-04-30T15:27:33.271251+00:00] [stderr]    9 speex
+[2026-04-30T15:27:33.273758+00:00] [stderr]    10 upmix
+[2026-04-30T15:27:33.276626+00:00] [stderr]    11 vdownmix
+[2026-04-30T15:27:33.279119+00:00] [stderr]    12 dmix
+[2026-04-30T15:27:33.280697+00:00] [stderr]  * 13 default
+[2026-04-30T15:27:33.282897+00:00] [stderr] Use device: 13
+[2026-04-30T15:27:33.285260+00:00] [stderr]   Name: default
+[2026-04-30T15:27:33.287702+00:00] [stderr]   Max input channels: 32
+[2026-04-30T15:27:33.310066+00:00] [stderr] Started 111111111
+[2026-04-30T15:27:56.310864+00:00] [stderr] 
+[2026-04-30T15:27:56.945601+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:28:11.990415+00:00] [stdout] [tts -> voice] received: [tts -> voice]play end success
+[2026-04-30T15:28:14.502050+00:00] [stderr] 0:你能听见吗
+[2026-04-30T15:28:14.502720+00:00] [stderr] 
+[2026-04-30T15:28:14.503692+00:00] [stderr] 
+[2026-04-30T15:28:15.116944+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:29:09.208851+00:00] [stdout] [tts -> voice] received: [tts -> voice]play end success
+[2026-04-30T15:29:31.517970+00:00] [system] stopping pid=4299
+[2026-04-30T15:29:31.519494+00:00] [stderr] 1:介绍一下
+[2026-04-30T15:29:31.520260+00:00] [stderr] Caught Ctrl + C. Exiting...
+[2026-04-30T15:45:00.657482+00:00] [system] started with pid=4354
+[2026-04-30T15:45:00.828290+00:00] [stderr] /home/kickpi/work/RK3576_LLMProj/voice/sherpa-onnx/sherpa-onnx/csrc/parse-options.cc:Read:375 ../sherpa-onnx/build/bin/sherpa-onnx-microphone-test1 --tokens=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt --encoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx --decoder=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx --joiner=./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx 
+[2026-04-30T15:45:00.828900+00:00] [stderr] 
+[2026-04-30T15:45:00.831092+00:00] [stderr] OnlineRecognizerConfig(feat_config=FeatureExtractorConfig(sampling_rate=16000, feature_dim=80, low_freq=20, high_freq=-400, dither=0, normalize_samples=True, snip_edges=False), model_config=OnlineModelConfig(transducer=OnlineTransducerModelConfig(encoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/encoder-epoch-99-avg-1.int8.onnx", decoder="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/decoder-epoch-99-avg-1.onnx", joiner="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/joiner-epoch-99-avg-1.int8.onnx"), paraformer=OnlineParaformerModelConfig(encoder="", decoder=""), wenet_ctc=OnlineWenetCtcModelConfig(model="", chunk_size=16, num_left_chunks=4), zipformer2_ctc=OnlineZipformer2CtcModelConfig(model=""), nemo_ctc=OnlineNeMoCtcModelConfig(model=""), provider_config=ProviderConfig(device=0, provider="cpu", cuda_config=CudaConfig(cudnn_conv_algo_search=1), trt_config=TensorrtConfig(trt_max_workspace_size=2147483647, trt_max_partition_iterations=10, trt_min_subgraph_size=5, trt_fp16_enable="True", trt_detailed_build_log="False", trt_engine_cache_enable="True", trt_engine_cache_path=".", trt_timing_cache_enable="True", trt_timing_cache_path=".",trt_dump_subgraphs="False" )), tokens="./sherpa-onnx-streaming-zipformer-small-bilingual-zh-en-2023-02-16/tokens.txt", num_threads=1, warm_up=0, debug=False, model_type="", modeling_unit="cjkchar", bpe_vocab=""), lm_config=OnlineLMConfig(model="", scale=0.5, shallow_fusion=True), endpoint_config=EndpointConfig(rule1=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=2.4, min_utterance_length=0), rule2=EndpointRule(must_contain_nonsilence=True, min_trailing_silence=0.4, min_utterance_length=0), rule3=EndpointRule(must_contain_nonsilence=False, min_trailing_silence=0, min_utterance_length=20)), ctc_fst_decoder_config=OnlineCtcFstDecoderConfig(graph="", max_active=3000), enable_endpoint=True, max_active_paths=4, hotwords_score=1.5, hotwords_file="", decoding_method="greedy_search", blank_penalty=0, temperature_scale=2, rule_fsts="", rule_fars="")
+[2026-04-30T15:45:20.400364+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.front.0:CARD=0'
+[2026-04-30T15:45:20.404062+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.405826+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.406727+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM front
+[2026-04-30T15:45:20.407579+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+[2026-04-30T15:45:20.408375+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+[2026-04-30T15:45:20.409511+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+[2026-04-30T15:45:20.418376+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:45:20.419861+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.423500+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.424831+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T15:45:20.426100+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:45:20.427367+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.428586+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.431777+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround21
+[2026-04-30T15:45:20.434944+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround40.0:CARD=0'
+[2026-04-30T15:45:20.436138+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.439304+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.442709+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround40
+[2026-04-30T15:45:20.444001+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:45:20.447727+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.448974+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.452701+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround41
+[2026-04-30T15:45:20.456229+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:45:20.457296+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.461103+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.462968+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround50
+[2026-04-30T15:45:20.464747+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround51.0:CARD=0'
+[2026-04-30T15:45:20.470062+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.473735+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.477595+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround51
+[2026-04-30T15:45:20.482828+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.surround71.0:CARD=0'
+[2026-04-30T15:45:20.484991+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.486105+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.491235+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM surround71
+[2026-04-30T15:45:20.496705+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:45:20.499632+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.505819+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.509580+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958
+[2026-04-30T15:45:20.512628+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:45:20.516050+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.521497+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.523535+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T15:45:20.526340+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:45:20.529476+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.531564+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.537531+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM spdif
+[2026-04-30T15:45:20.541568+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T15:45:20.543928+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+[2026-04-30T15:45:20.547691+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T15:45:20.553751+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+[2026-04-30T15:45:20.555925+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T15:45:20.557840+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+[2026-04-30T15:45:20.561494+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.C.' truncated to 31 characters, might not be unique
+[2026-04-30T15:45:20.563839+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:45:20.565448+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:45:20.569328+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:45:20.573357+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:45:20.577426+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:45:20.579037+00:00] [stderr] snd_pcm_jack_open: WARNING: JACK client name 'sherpa-onnx-microphone-test1.P.' truncated to 31 characters, might not be unique
+[2026-04-30T15:45:20.581660+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:45:20.583571+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:45:20.586199+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:45:20.588670+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:45:20.591640+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:45:20.594207+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T15:45:20.595981+00:00] [stderr] ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) Cannot open device /dev/dsp
+[2026-04-30T15:45:20.778063+00:00] [stderr] ALSA lib pcm_a52.c:1001:(_snd_pcm_a52_open) a52 is only for playback
+[2026-04-30T15:45:20.790572+00:00] [stderr] ALSA lib confmisc.c:1377:(snd_func_refer) Unable to find definition 'cards.0.pcm.iec958.0:CARD=0,AES0=6,AES1=130,AES2=0,AES3=2'
+[2026-04-30T15:45:20.791230+00:00] [stderr] ALSA lib conf.c:5204:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[2026-04-30T15:45:20.792225+00:00] [stderr] ALSA lib conf.c:5727:(snd_config_expand) Evaluate error: No such file or directory
+[2026-04-30T15:45:20.794079+00:00] [stderr] ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM iec958:{AES0 0x6 AES1 0x82 AES2 0x0 AES3 0x2 CARD 0}
+[2026-04-30T15:45:20.810091+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T15:45:20.810719+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T15:45:20.811351+00:00] [stderr] ALSA lib confmisc.c:160:(snd_config_get_card) Invalid field card
+[2026-04-30T15:45:20.812332+00:00] [stderr] ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) Invalid card 'card'
+[2026-04-30T15:45:20.934312+00:00] [stderr] Cannot connect to server socket err = No such file or directory
+[2026-04-30T15:45:20.935914+00:00] [stderr] Cannot connect to server request channel
+[2026-04-30T15:45:20.938259+00:00] [stderr] jack server is not running or cannot be started
+[2026-04-30T15:45:20.941266+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:45:20.945954+00:00] [stderr] JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+[2026-04-30T15:45:20.947342+00:00] [stderr] Num devices: 14
+[2026-04-30T15:45:20.950065+00:00] [stderr]    0 rockchip-es8388: dailink-multicodecs ES8323 HiFi-0 (hw:0,0)
+[2026-04-30T15:45:20.953300+00:00] [stderr]    1 rockchip-dp0: spdif-hifi-0 (hw:1,0)
+[2026-04-30T15:45:20.954540+00:00] [stderr]    2 rockchip-hdmi: i2s-hifi-0 (hw:2,0)
+[2026-04-30T15:45:20.955377+00:00] [stderr]    3 USB Audio Device: - (hw:3,0)
+[2026-04-30T15:45:20.956255+00:00] [stderr]    4 sysdefault
+[2026-04-30T15:45:20.961950+00:00] [stderr]    5 lavrate
+[2026-04-30T15:45:20.964414+00:00] [stderr]    6 samplerate
+[2026-04-30T15:45:20.966047+00:00] [stderr]    7 speexrate
+[2026-04-30T15:45:20.969008+00:00] [stderr]    8 pulse
+[2026-04-30T15:45:20.972575+00:00] [stderr]    9 speex
+[2026-04-30T15:45:20.974161+00:00] [stderr]    10 upmix
+[2026-04-30T15:45:20.979345+00:00] [stderr]    11 vdownmix
+[2026-04-30T15:45:20.982519+00:00] [stderr]    12 dmix
+[2026-04-30T15:45:20.987113+00:00] [stderr]  * 13 default
+[2026-04-30T15:45:20.989117+00:00] [stderr] Use device: 13
+[2026-04-30T15:45:20.990278+00:00] [stderr]   Name: default
+[2026-04-30T15:45:20.992004+00:00] [stderr]   Max input channels: 32
+[2026-04-30T15:45:20.997462+00:00] [stderr] Started 111111111
+[2026-04-30T15:45:24.426239+00:00] [stderr] 
+[2026-04-30T15:45:24.728329+00:00] [stderr] 0:你[2K
+[2026-04-30T15:45:24.737030+00:00] [stderr] 
+[2026-04-30T15:45:25.049865+00:00] [stderr] 0:你是什么[2K
+[2026-04-30T15:45:25.055704+00:00] [stderr] 
+[2026-04-30T15:45:25.705775+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:46:08.469755+00:00] [stdout] [tts -> voice] received: [tts -> voice]play end success
+[2026-04-30T15:46:32.167640+00:00] [stderr] 0:你是什么模型
+[2026-04-30T15:46:32.175376+00:00] [stderr] 
+[2026-04-30T15:46:32.176608+00:00] [stderr] 
+[2026-04-30T15:46:32.455141+00:00] [stderr] 1:你能[2K
+[2026-04-30T15:46:32.457411+00:00] [stderr] 
+[2026-04-30T15:46:33.090892+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:46:47.330133+00:00] [stdout] [tts -> voice] received: [tts -> voice]play end success
+[2026-04-30T15:47:16.175392+00:00] [stderr] 1:你能听见吗
+[2026-04-30T15:47:16.177424+00:00] [stderr] 
+[2026-04-30T15:47:16.178331+00:00] [stderr] 
+[2026-04-30T15:47:16.451280+00:00] [stderr] 2:介绍[2K
+[2026-04-30T15:47:16.454245+00:00] [stderr] 
+[2026-04-30T15:47:17.090983+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:47:32.249468+00:00] [stdout] [tts -> voice] received: [tts -> voice]play end success
+[2026-04-30T15:47:46.364297+00:00] [stderr] 2:介绍一下你
+[2026-04-30T15:47:46.365364+00:00] [stderr] 
+[2026-04-30T15:47:46.366360+00:00] [stderr] 
+[2026-04-30T15:47:46.674315+00:00] [stderr] 3:介绍一[2K
+[2026-04-30T15:47:46.675339+00:00] [stderr] 
+[2026-04-30T15:47:46.953735+00:00] [stderr] 3:介绍一下北[2K
+[2026-04-30T15:47:46.954719+00:00] [stderr] 
+[2026-04-30T15:47:47.593463+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:48:27.874030+00:00] [stdout] [tts -> voice] received: [tts -> voice]play end success
+[2026-04-30T15:52:11.617901+00:00] [stderr] 3:介绍一下北京
+[2026-04-30T15:52:11.631374+00:00] [stderr] 
+[2026-04-30T15:52:11.633823+00:00] [stderr] 
+[2026-04-30T15:52:11.878375+00:00] [stderr] 4:现[2K
+[2026-04-30T15:52:11.880092+00:00] [stderr] 
+[2026-04-30T15:52:12.529307+00:00] [stdout] [llm -> voice] received: llm sucess reply !!!
+[2026-04-30T15:52:20.164629+00:00] [stdout] [tts -> voice] received: [tts -> voice]play end success
+[2026-04-30T15:55:59.338999+00:00] [system] stopping pid=4354
+[2026-04-30T15:55:59.347486+00:00] [stderr] 4:现在几点
+[2026-04-30T15:55:59.349573+00:00] [stderr] Caught Ctrl + C. Exiting...

@@ -1,0 +1,275 @@
+[2026-04-30T14:29:54.604790+00:00] [system] started with pid=5005
+[2026-04-30T14:29:54.666354+00:00] [stdout] rkllm init start
+[2026-04-30T14:29:54.666959+00:00] [stdout] I rkllm: rkllm-runtime version: 1.2.0, rknpu driver version: 0.9.7, platform: RK3576
+[2026-04-30T14:29:54.676885+00:00] [stdout] I rkllm: loading rkllm model from /home/kickpi/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm
+[2026-04-30T14:29:55.608615+00:00] [stdout] I rkllm: rkllm-toolkit version: 1.2.0, max_context_limit: 4096, npu_core_num: 2, target_platform: RK3576
+[2026-04-30T14:30:00.593625+00:00] [stdout] I rkllm: Enabled cpus: [0, 2]
+[2026-04-30T14:30:00.609524+00:00] [stdout] I rkllm: Enabled cpus num: 2
+[2026-04-30T14:30:00.610528+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:30:00.611509+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:30:00.612552+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜><think>\n
+[2026-04-30T14:30:00.613588+00:00] [stdout] rkllm init success
+[2026-04-30T14:30:00.614382+00:00] [stdout] I rkllm: reset chat template:
+[2026-04-30T14:30:00.615272+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:30:00.616334+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:30:00.617320+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜>
+[2026-04-30T14:30:28.517708+00:00] [stdout] [voice -> llm] received: 喂喂
+[2026-04-30T14:30:28.929946+00:00] [stdout] <think>
+[2026-04-30T14:30:28.934241+00:00] [stdout] 
+[2026-04-30T14:30:28.935490+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:30:28.936760+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:30:29.208985+00:00] [stdout] </think>
+[2026-04-30T14:30:29.209850+00:00] [stdout] 
+[2026-04-30T14:30:29.210947+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:30:29.213120+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:30:29.491522+00:00] [stdout] 喂，[tts -> llm] received : Echo: received
+[2026-04-30T14:30:29.778185+00:00] [stdout] 喂，[tts -> llm] received : Echo: received
+[2026-04-30T14:30:30.076141+00:00] [stdout] 喂！[tts -> llm] received : Echo: received
+[2026-04-30T14:30:31.117419+00:00] [stdout]  希希来咯？[tts -> llm] received : Echo: received
+[2026-04-30T14:30:31.268584+00:00] [stdout] [tts -> llm] received: Echo: received
+[2026-04-30T14:35:29.820245+00:00] [system] stopping pid=5005
+[2026-04-30T14:35:29.822360+00:00] [stdout] 
+[2026-04-30T14:35:29.823130+00:00] [stdout] 程序即将退出
+[2026-04-30T14:36:31.610421+00:00] [system] started with pid=5869
+[2026-04-30T14:36:31.645113+00:00] [stdout] rkllm init start
+[2026-04-30T14:36:31.645620+00:00] [stdout] I rkllm: rkllm-runtime version: 1.2.0, rknpu driver version: 0.9.7, platform: RK3576
+[2026-04-30T14:36:31.649330+00:00] [stdout] I rkllm: loading rkllm model from /home/kickpi/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm
+[2026-04-30T14:36:32.562089+00:00] [stdout] I rkllm: rkllm-toolkit version: 1.2.0, max_context_limit: 4096, npu_core_num: 2, target_platform: RK3576
+[2026-04-30T14:36:37.306493+00:00] [stdout] I rkllm: Enabled cpus: [0, 2]
+[2026-04-30T14:36:37.318865+00:00] [stdout] I rkllm: Enabled cpus num: 2
+[2026-04-30T14:36:37.326523+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:36:37.327426+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:36:37.328224+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜><think>\n
+[2026-04-30T14:36:37.328890+00:00] [stdout] rkllm init success
+[2026-04-30T14:36:37.329477+00:00] [stdout] I rkllm: reset chat template:
+[2026-04-30T14:36:37.330219+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:36:37.330878+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:36:37.331610+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜>
+[2026-04-30T14:38:59.670992+00:00] [system] stopping pid=5869
+[2026-04-30T14:38:59.686729+00:00] [stdout] 程序即将退出
+[2026-04-30T14:45:37.526173+00:00] [system] started with pid=7139
+[2026-04-30T14:45:37.569425+00:00] [stdout] rkllm init start
+[2026-04-30T14:45:37.570023+00:00] [stdout] I rkllm: rkllm-runtime version: 1.2.0, rknpu driver version: 0.9.7, platform: RK3576
+[2026-04-30T14:45:37.573616+00:00] [stdout] I rkllm: loading rkllm model from /home/kickpi/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm
+[2026-04-30T14:45:38.458958+00:00] [stdout] I rkllm: rkllm-toolkit version: 1.2.0, max_context_limit: 4096, npu_core_num: 2, target_platform: RK3576
+[2026-04-30T14:45:43.520560+00:00] [stdout] I rkllm: Enabled cpus: [0, 2]
+[2026-04-30T14:45:43.522301+00:00] [stdout] I rkllm: Enabled cpus num: 2
+[2026-04-30T14:45:43.524747+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:45:43.526342+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:45:43.530407+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜><think>\n
+[2026-04-30T14:45:43.532272+00:00] [stdout] rkllm init success
+[2026-04-30T14:45:43.533471+00:00] [stdout] I rkllm: reset chat template:
+[2026-04-30T14:45:43.534937+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:45:43.536371+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:45:43.537188+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜>
+[2026-04-30T14:46:20.360699+00:00] [stdout] [voice -> llm] received: 喂
+[2026-04-30T14:46:20.914932+00:00] [stdout] <think>
+[2026-04-30T14:46:20.942684+00:00] [stdout] 
+[2026-04-30T14:46:20.956749+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:46:20.958966+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:46:21.283329+00:00] [stdout] </think>
+[2026-04-30T14:46:21.306532+00:00] [stdout] 
+[2026-04-30T14:46:21.307935+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:46:21.308933+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:46:21.665164+00:00] [stdout] 喂，[tts -> llm] received : Echo: received
+[2026-04-30T14:46:22.048687+00:00] [stdout] 你好！[tts -> llm] received : Echo: received
+[2026-04-30T14:52:19.832460+00:00] [system] started with pid=3515
+[2026-04-30T14:52:19.890766+00:00] [stdout] rkllm init start
+[2026-04-30T14:52:19.891605+00:00] [stdout] I rkllm: rkllm-runtime version: 1.2.0, rknpu driver version: 0.9.7, platform: RK3576
+[2026-04-30T14:52:19.903209+00:00] [stdout] I rkllm: loading rkllm model from /home/kickpi/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm
+[2026-04-30T14:52:20.918569+00:00] [stdout] I rkllm: rkllm-toolkit version: 1.2.0, max_context_limit: 4096, npu_core_num: 2, target_platform: RK3576
+[2026-04-30T14:52:25.567089+00:00] [stdout] I rkllm: Enabled cpus: [0, 2]
+[2026-04-30T14:52:25.570701+00:00] [stdout] I rkllm: Enabled cpus num: 2
+[2026-04-30T14:52:25.575056+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:52:25.575990+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:52:25.577278+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜><think>\n
+[2026-04-30T14:52:25.578350+00:00] [stdout] rkllm init success
+[2026-04-30T14:52:25.579078+00:00] [stdout] I rkllm: reset chat template:
+[2026-04-30T14:52:25.579984+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T14:52:25.580935+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T14:52:25.582055+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜>
+[2026-04-30T14:53:13.682366+00:00] [stdout] [voice -> llm] received: 你是什么模型
+[2026-04-30T14:53:14.200345+00:00] [stdout] <think>
+[2026-04-30T14:53:14.202632+00:00] [stdout] 
+[2026-04-30T14:53:14.206194+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:53:14.209491+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:53:14.538660+00:00] [stdout] </think>
+[2026-04-30T14:53:14.542328+00:00] [stdout] 
+[2026-04-30T14:53:14.545412+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:53:14.548764+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T14:53:16.216569+00:00] [stdout] 我是DeepSeek-R1,一个人工智能助手，[tts -> llm] received : Echo: received
+[2026-04-30T14:53:18.089558+00:00] [stdout] 通过深度学习技术 artificial intelligence 来实现的。[tts -> llm] received : Echo: received
+[2026-04-30T14:53:20.052703+00:00] [stdout] 我理解您的问题并时刻关注人工智能的发展和应用。[tts -> llm] received : Echo: received
+[2026-04-30T14:53:20.205746+00:00] [stdout] [tts -> llm] received: Echo: received
+[2026-04-30T15:15:09.623073+00:00] [system] started with pid=3708
+[2026-04-30T15:15:09.682050+00:00] [stdout] rkllm init start
+[2026-04-30T15:15:09.683207+00:00] [stdout] I rkllm: rkllm-runtime version: 1.2.0, rknpu driver version: 0.9.7, platform: RK3576
+[2026-04-30T15:15:09.689775+00:00] [stdout] I rkllm: loading rkllm model from /home/kickpi/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm
+[2026-04-30T15:15:10.583428+00:00] [stdout] I rkllm: rkllm-toolkit version: 1.2.0, max_context_limit: 4096, npu_core_num: 2, target_platform: RK3576
+[2026-04-30T15:15:15.524557+00:00] [stdout] I rkllm: Enabled cpus: [0, 2]
+[2026-04-30T15:15:15.528304+00:00] [stdout] I rkllm: Enabled cpus num: 2
+[2026-04-30T15:15:15.530906+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T15:15:15.531613+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T15:15:15.535066+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜><think>\n
+[2026-04-30T15:15:15.536161+00:00] [stdout] rkllm init success
+[2026-04-30T15:15:15.538554+00:00] [stdout] I rkllm: reset chat template:
+[2026-04-30T15:15:15.540987+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T15:15:15.543892+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T15:15:15.546429+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜>
+[2026-04-30T15:15:50.678638+00:00] [stdout] [voice -> llm] received: 你是什么模型
+[2026-04-30T15:15:51.126555+00:00] [stdout] <think>
+[2026-04-30T15:15:51.132348+00:00] [stdout] 
+[2026-04-30T15:15:51.133742+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:15:51.137637+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:15:51.414591+00:00] [stdout] </think>
+[2026-04-30T15:15:51.416636+00:00] [stdout] 
+[2026-04-30T15:15:51.418115+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:15:51.419493+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:15:52.950734+00:00] [stdout] 我是DeepSeek-R1,一个人工智能助手，[tts -> llm] received : Echo: received
+[2026-04-30T15:15:54.641048+00:00] [stdout] 通过深度学习技术 artificial intelligence 来实现的。[tts -> llm] received : Echo: received
+[2026-04-30T15:15:56.845307+00:00] [stdout] 我理解您的问题并时刻关注人工智能的发展和应用。[tts -> llm] received : Echo: received
+[2026-04-30T15:15:56.989778+00:00] [stdout] [tts -> llm] received: Echo: received
+[2026-04-30T15:27:09.623850+00:00] [system] started with pid=4273
+[2026-04-30T15:27:09.644300+00:00] [stdout] rkllm init start
+[2026-04-30T15:27:09.644962+00:00] [stdout] I rkllm: rkllm-runtime version: 1.2.0, rknpu driver version: 0.9.7, platform: RK3576
+[2026-04-30T15:27:09.649419+00:00] [stdout] I rkllm: loading rkllm model from /home/kickpi/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm
+[2026-04-30T15:27:10.536623+00:00] [stdout] I rkllm: rkllm-toolkit version: 1.2.0, max_context_limit: 4096, npu_core_num: 2, target_platform: RK3576
+[2026-04-30T15:27:15.244430+00:00] [stdout] I rkllm: Enabled cpus: [0, 2]
+[2026-04-30T15:27:15.250318+00:00] [stdout] I rkllm: Enabled cpus num: 2
+[2026-04-30T15:27:15.252308+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T15:27:15.254376+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T15:27:15.258412+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜><think>\n
+[2026-04-30T15:27:15.259552+00:00] [stdout] rkllm init success
+[2026-04-30T15:27:15.261795+00:00] [stdout] I rkllm: reset chat template:
+[2026-04-30T15:27:15.263372+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T15:27:15.266161+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T15:27:15.267521+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜>
+[2026-04-30T15:27:56.941356+00:00] [stdout] [voice -> llm] received: 你能听见吗
+[2026-04-30T15:27:57.412622+00:00] [stdout] <think>
+[2026-04-30T15:27:57.415785+00:00] [stdout] 
+[2026-04-30T15:27:57.417291+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:27:57.419123+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:27:57.709448+00:00] [stdout] </think>
+[2026-04-30T15:27:57.711279+00:00] [stdout] 
+[2026-04-30T15:27:57.713473+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:27:57.714623+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:27:58.149073+00:00] [stdout] 很抱歉，[tts -> llm] received : Echo: received
+[2026-04-30T15:27:59.039079+00:00] [stdout] 目前我无法听到你。[tts -> llm] received : Echo: received
+[2026-04-30T15:28:00.380751+00:00] [stdout] 如果你有特定的疑问或需要帮助，请[tts -> llm] received : Echo: received
+[2026-04-30T15:28:00.712025+00:00] [stdout] 告诉我，[tts -> llm] received : Echo: received
+[2026-04-30T15:28:01.918969+00:00] [stdout] 我会尽力为你提供信息和解答。[tts -> llm] received : Echo: received
+[2026-04-30T15:28:02.074308+00:00] [stdout] [tts -> llm] received: Echo: received
+[2026-04-30T15:28:15.116520+00:00] [stdout] 
+[2026-04-30T15:28:15.117594+00:00] [stdout] [voice -> llm] received: 介绍一下
+[2026-04-30T15:28:18.927067+00:00] [stdout] <think>0. What is the difference between a regular expression and a regex? (Please provide a detailed explanation.)*
+[2026-04-30T15:28:18.928139+00:00] [stdout] 
+[2026-04-30T15:28:18.930106+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:28:18.934248+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:28:19.229431+00:00] [stdout] </think>
+[2026-04-30T15:28:19.230284+00:00] [stdout] 
+[2026-04-30T15:28:19.231823+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:28:19.233865+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:28:31.466929+00:00] [stdout] A regular expression (RE) and a regular expression (regex) are essentially synonymous terms, but with slightly different naming conventions. A regular expression is typically referred to as a "regular expression," while it is also known as a "re." Both terms refer to a pattern that can be used to match or describe strings of characters in various programming languages, especially those that support regex[tts -> llm] received: Echo: received
+[2026-04-30T15:44:50.611219+00:00] [system] started with pid=4342
+[2026-04-30T15:44:50.665101+00:00] [stdout] rkllm init start
+[2026-04-30T15:44:50.666947+00:00] [stdout] I rkllm: rkllm-runtime version: 1.2.0, rknpu driver version: 0.9.7, platform: RK3576
+[2026-04-30T15:44:50.676604+00:00] [stdout] I rkllm: loading rkllm model from /home/kickpi/work/RK3576_LLMProj/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_w4a16_RK3576.rkllm
+[2026-04-30T15:44:51.613248+00:00] [stdout] I rkllm: rkllm-toolkit version: 1.2.0, max_context_limit: 4096, npu_core_num: 2, target_platform: RK3576
+[2026-04-30T15:44:56.372988+00:00] [stdout] I rkllm: Enabled cpus: [0, 2]
+[2026-04-30T15:44:56.378114+00:00] [stdout] I rkllm: Enabled cpus num: 2
+[2026-04-30T15:44:56.381039+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T15:44:56.384053+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T15:44:56.388705+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜><think>\n
+[2026-04-30T15:44:56.393069+00:00] [stdout] rkllm init success
+[2026-04-30T15:44:56.397087+00:00] [stdout] I rkllm: reset chat template:
+[2026-04-30T15:44:56.398821+00:00] [stdout] I rkllm: system_prompt: 
+[2026-04-30T15:44:56.403033+00:00] [stdout] I rkllm: prompt_prefix: <｜User｜>
+[2026-04-30T15:44:56.405923+00:00] [stdout] I rkllm: prompt_postfix: <｜Assistant｜>
+[2026-04-30T15:45:25.705381+00:00] [stdout] [voice -> llm] received: 你是什么模型
+[2026-04-30T15:45:26.126730+00:00] [stdout] <think>
+[2026-04-30T15:45:26.128254+00:00] [stdout] 
+[2026-04-30T15:45:26.129954+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:45:26.131855+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:45:26.419642+00:00] [stdout] </think>
+[2026-04-30T15:45:26.420965+00:00] [stdout] 
+[2026-04-30T15:45:26.421457+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:45:26.422170+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:45:27.881846+00:00] [stdout] 我是DeepSeek-R1,一个人工智能助手，[tts -> llm] received : Echo: received
+[2026-04-30T15:45:29.545027+00:00] [stdout] 通过深度学习技术 artificial intelligence 来实现的。[tts -> llm] received : Echo: received
+[2026-04-30T15:45:31.442332+00:00] [stdout] 我理解您的问题并时刻关注人工智能的发展和应用。[tts -> llm] received : Echo: received
+[2026-04-30T15:45:31.680767+00:00] [stdout] [tts -> llm] received: Echo: received
+[2026-04-30T15:46:33.087385+00:00] [stdout] 
+[2026-04-30T15:46:33.091817+00:00] [stdout] [voice -> llm] received: 你能听见吗
+[2026-04-30T15:46:33.508434+00:00] [stdout] <think>
+[2026-04-30T15:46:33.510806+00:00] [stdout] 
+[2026-04-30T15:46:33.513063+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:46:33.514166+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:46:33.800574+00:00] [stdout] </think>
+[2026-04-30T15:46:33.803199+00:00] [stdout] 
+[2026-04-30T15:46:33.804163+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:46:33.807920+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:46:34.247415+00:00] [stdout] 很抱歉，[tts -> llm] received : Echo: received
+[2026-04-30T15:46:35.153218+00:00] [stdout] 目前我无法听到你。[tts -> llm] received : Echo: received
+[2026-04-30T15:46:36.497788+00:00] [stdout] 如果你有特定的疑问或需要帮助，请[tts -> llm] received : Echo: received
+[2026-04-30T15:46:36.801123+00:00] [stdout] 告诉我，[tts -> llm] received : Echo: received
+[2026-04-30T15:46:38.018969+00:00] [stdout] 我会尽力为你提供信息和解答。[tts -> llm] received : Echo: received
+[2026-04-30T15:46:38.170509+00:00] [stdout] [tts -> llm] received: Echo: received
+[2026-04-30T15:47:17.090692+00:00] [stdout] 
+[2026-04-30T15:47:17.093211+00:00] [stdout] [voice -> llm] received: 介绍一下你
+[2026-04-30T15:47:17.488171+00:00] [stdout] <think>
+[2026-04-30T15:47:17.490068+00:00] [stdout] 
+[2026-04-30T15:47:17.491831+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:17.493148+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:17.779226+00:00] [stdout] </think>
+[2026-04-30T15:47:17.780539+00:00] [stdout] 
+[2026-04-30T15:47:17.783344+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:17.784902+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:18.070825+00:00] [stdout] 你好！[tts -> llm] received : Echo: received
+[2026-04-30T15:47:19.682923+00:00] [stdout] 我是DeepSeek-R1, 一个AI助手，[tts -> llm] received : Echo: received
+[2026-04-30T15:47:20.570744+00:00] [stdout] 这里可以为你提供帮助。[tts -> llm] received : Echo: received
+[2026-04-30T15:47:21.575885+00:00] [stdout] 有什么我可以帮你的吗?[tts -> llm] received: Echo: received
+[2026-04-30T15:47:47.592414+00:00] [stdout] 
+[2026-04-30T15:47:47.598311+00:00] [stdout] [voice -> llm] received: 介绍一下北京
+[2026-04-30T15:47:47.949225+00:00] [stdout] <think>
+[2026-04-30T15:47:47.950230+00:00] [stdout] 
+[2026-04-30T15:47:47.951479+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:47.952914+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:48.237810+00:00] [stdout] </think>
+[2026-04-30T15:47:48.239109+00:00] [stdout] 
+[2026-04-30T15:47:48.239947+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:48.241330+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:48.533593+00:00] [stdout] 北京，[tts -> llm] received : Echo: received
+[2026-04-30T15:47:49.398088+00:00] [stdout] 全称中国首都北京，[tts -> llm] received : Echo: received
+[2026-04-30T15:47:50.569388+00:00] [stdout] 是中华人民共和国的省会城市，[tts -> llm] received : Echo: received
+[2026-04-30T15:47:51.159725+00:00] [stdout] 位于北京市区。[tts -> llm] received : Echo: received
+[2026-04-30T15:47:52.238568+00:00] [stdout] 它是中国历史上的重要首都，[tts -> llm] received : Echo: received
+[2026-04-30T15:47:53.853242+00:00] [stdout] 也是中国文化、经济和科技的中心之一。
+[2026-04-30T15:47:53.854386+00:00] [stdout] 
+[2026-04-30T15:47:53.857214+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:53.860244+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:53.862779+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:54.893540+00:00] [stdout] ### 历史背景
+[2026-04-30T15:47:54.895081+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:47:55.883194+00:00] [stdout] 北京的历史可以追溯到古代，[tts -> llm] received : Echo: received
+[2026-04-30T15:47:57.464537+00:00] [stdout] 最初是古埃及文明的发源地之一。[tts -> llm] received : Echo: received
+[2026-04-30T15:47:58.223956+00:00] [stdout] 汉武帝时期，[tts -> llm] received : Echo: received
+[2026-04-30T15:47:59.544623+00:00] [stdout] 北京曾是东汉时期的都城，[tts -> llm] received : Echo: received
+[2026-04-30T15:48:00.755473+00:00] [stdout] 后来成为东汉的都城，[tts -> llm] received : Echo: received
+[2026-04-30T15:48:01.792779+00:00] [stdout] 后又迁至北魏，[tts -> llm] received : Echo: received
+[2026-04-30T15:48:02.391906+00:00] [stdout] 再到南朝、[tts -> llm] received: Echo: received
+[2026-04-30T15:52:12.525852+00:00] [stdout] 
+[2026-04-30T15:52:12.530270+00:00] [stdout] [voice -> llm] received: 现在几点
+[2026-04-30T15:52:12.927847+00:00] [stdout] <think>
+[2026-04-30T15:52:12.928732+00:00] [stdout] 
+[2026-04-30T15:52:12.931018+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:52:12.932291+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:52:13.214762+00:00] [stdout] </think>
+[2026-04-30T15:52:13.215385+00:00] [stdout] 
+[2026-04-30T15:52:13.216513+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:52:13.217665+00:00] [stdout] [tts -> llm] received : Echo: received
+[2026-04-30T15:52:13.501558+00:00] [stdout] 您好，[tts -> llm] received : Echo: received
+[2026-04-30T15:52:14.698388+00:00] [stdout] 建议您联网获取当前实时信息。[tts -> llm] received : Echo: received
+[2026-04-30T15:52:14.857416+00:00] [stdout] [tts -> llm] received: Echo: received
+[2026-04-30T15:55:59.812201+00:00] [system] stopping pid=4342
+[2026-04-30T15:55:59.817293+00:00] [stdout] 
+[2026-04-30T15:55:59.818836+00:00] [stdout] 程序即将退出

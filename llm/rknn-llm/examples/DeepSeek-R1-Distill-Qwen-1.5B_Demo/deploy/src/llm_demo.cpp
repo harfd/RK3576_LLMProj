@@ -36,6 +36,7 @@ zmq_component::ZmqServer server;
 zmq_component::ZmqClient client("tcp://localhost:7777");
 
 std::wstring buffer_; 
+//截断字符，便于流式输出
 static const std::set<wchar_t> split_chars = {
     L'：',   
     L'，',   
