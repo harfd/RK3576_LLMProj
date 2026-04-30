@@ -33,7 +33,9 @@ function updateClock() {
 }
 
 function setHint(text) {
-  actionHintEl.textContent = text;
+  if (actionHintEl) {
+    actionHintEl.textContent = text;
+  }
 }
 
 function setLastError(text) {
@@ -143,7 +145,6 @@ function renderServices() {
     node.querySelector(".service-log-at").textContent = formatTime(service.last_log_at);
     node.querySelector(".service-exit-code").textContent = service.exit_code ?? "-";
     node.querySelector(".service-error").textContent = service.last_error || "暂无异常";
-
     node.querySelector(".service-start").addEventListener("click", () => invokeServiceAction(service.key, "start"));
     node.querySelector(".service-restart").addEventListener("click", () => invokeServiceAction(service.key, "restart"));
     node.querySelector(".service-stop").addEventListener("click", () => invokeServiceAction(service.key, "stop"));
@@ -202,7 +203,7 @@ function applyConversationEvent(event) {
     session.llmInput = event.text || session.llmInput;
   }
   if (event.type === "llm_output") {
-    session.llmOutput = event.text || session.llmOutput;
+    session.llmOutput = appendChunk(session.llmOutput, event.text);
   }
   if (event.type === "tts_text") {
     session.ttsText = event.text || session.ttsText;
@@ -241,9 +242,22 @@ function renderDialogBubble(label, text, role) {
   return `
     <div class="dialog-bubble ${role}">
       <span class="dialog-role">${label}</span>
-      <div class="dialog-text">${text}</div>
+      <div class="dialog-text">${escapeHtml(text)}</div>
     </div>
   `;
+}
+
+function appendChunk(existing, next) {
+  const incoming = (next || "").trim();
+  if (!incoming) {
+    return existing || "";
+  }
+
+  if (!existing) {
+    return incoming;
+  }
+
+  return `${existing}${incoming}`;
 }
 
 function pushLog(item) {
@@ -337,16 +351,6 @@ async function invokeGlobalAction(action) {
     return;
   }
 
-  if (action === "leave-fullscreen") {
-    const exited = await tryLeaveFullscreen();
-    if (exited) {
-      setHint("已请求退出全屏，现在可以尝试手动关闭窗口");
-    } else {
-      setHint("当前大概率是 Chromium kiosk 全屏，网页无法直接退出浏览器级全屏，请使用“退出界面”或外部方式关闭");
-    }
-    return;
-  }
-
   if (action === "open-kiosk-help") {
     const url = state.runtime?.url || "http://127.0.0.1:8090";
     setHint(`板端浏览器可全屏打开 ${url} ，或运行 ./launch_kiosk.sh`);
@@ -386,31 +390,6 @@ async function invokeGlobalAction(action) {
       state.pendingActions.delete(action);
     }
     syncPendingButtons();
-  }
-}
-
-async function tryLeaveFullscreen() {
-  try {
-    if (document.fullscreenElement && document.exitFullscreen) {
-      await document.exitFullscreen();
-      return true;
-    }
-
-    const webkitDoc = document;
-    if (webkitDoc.webkitFullscreenElement && webkitDoc.webkitExitFullscreen) {
-      webkitDoc.webkitExitFullscreen();
-      return true;
-    }
-
-    if (webkitDoc.webkitIsFullScreen && webkitDoc.webkitCancelFullScreen) {
-      webkitDoc.webkitCancelFullScreen();
-      return true;
-    }
-
-    return false;
-  } catch (error) {
-    console.error("leave fullscreen failed", error);
-    return false;
   }
 }
 

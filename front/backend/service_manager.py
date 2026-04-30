@@ -36,6 +36,7 @@ class ServiceState:
     last_error: str | None = None
     exit_code: int | None = None
     logs: deque[dict[str, Any]] = field(default_factory=lambda: deque(maxlen=LOG_HISTORY_LIMIT))
+    parser_state: dict[str, Any] = field(default_factory=dict)
 
     def snapshot(self) -> dict[str, Any]:
         return {
@@ -125,6 +126,7 @@ class ServiceManager:
             state.exit_code = None
             state.started_at = utc_now()
             state.stopped_at = None
+            state.parser_state.clear()
 
             command = ["bash", state.script]
             process = subprocess.Popen(
@@ -267,7 +269,7 @@ class ServiceManager:
 
                 self._append_runtime_log(state.key, stream_name, log_item["timestamp"], line)
 
-                for event in parse_line(state.key, stream_name, raw_line):
+                for event in parse_line(state.key, stream_name, raw_line, state.parser_state):
                     payload = deepcopy(event)
                     payload.setdefault("stream", stream_name)
                     if payload["type"] == "error":
