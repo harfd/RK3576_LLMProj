@@ -1,0 +1,18 @@
+INFO:     Started server process [4873]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8090 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59626 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59634 - "POST /api/services/tts/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59648 - "POST /api/services/llm/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44800 - "POST /api/services/voice/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54562 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54568 - "GET /api/meta HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54568 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54568 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59998 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59030 - "POST /api/exit HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4873]
