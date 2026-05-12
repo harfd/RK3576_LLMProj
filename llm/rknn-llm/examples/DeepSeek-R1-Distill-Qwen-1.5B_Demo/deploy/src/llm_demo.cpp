@@ -287,7 +287,7 @@ void Init(const string &model_path)
     param.extend_param.base_domain_id = 0;
     param.extend_param.embed_flash = 1;
     param.extend_param.enabled_cpus_num = 2;
-    param.extend_param.enabled_cpus_mask = CPU0 | CPU2;
+    param.extend_param.enabled_cpus_mask = CPU2 | CPU3;
 
     int ret = rkllm_init(&llmHandle, &param, callback);
     if (ret == 0)
