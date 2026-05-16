@@ -66,9 +66,9 @@ int main(int argc, char **argv) {
 
     try {
     
-        TTSModel model(argv[1]);
-        AudioPlayer player;
-        DoubleMessageQueue queue;
+        TTSModel model(argv[1]);   //加载 TTS 模型并执行推理
+        AudioPlayer player;        //播放 PCM 音频
+        DoubleMessageQueue queue;  //在线程之间传递文本和音频
 
         std::thread synthesis_thread(synthesis_worker, std::ref(queue), std::ref(model));
         std::thread playback_thread(playback_worker, std::ref(queue), std::ref(player));
