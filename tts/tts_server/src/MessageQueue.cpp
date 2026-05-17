@@ -1,7 +1,7 @@
 #include "MessageQueue.h"
 #include <string>
 
-void DoubleMessageQueue::push_text(const std::string &msg)
+void DoubleMessageQueue::push_text(const TextMessage &msg)
 {
     {
         std::lock_guard<std::mutex> lock(text_mutex_);
@@ -10,16 +10,16 @@ void DoubleMessageQueue::push_text(const std::string &msg)
     text_cond_.notify_one();
 }
 
-std::string DoubleMessageQueue::pop_text()
+TextMessage DoubleMessageQueue::pop_text()
 {
     std::unique_lock<std::mutex> lock(text_mutex_);
     text_cond_.wait(lock, [this]
                     { return !text_queue_.empty() || stop_; });
 
     if (stop_)
-        return "";
+        return {"", false, true};
 
-    std::string msg = std::move(text_queue_.front());
+    TextMessage msg = std::move(text_queue_.front());
     text_queue_.pop();
     return msg;
 }
